@@ -1,5 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2030,50:363a4f,100:4f7a99&height=210&section=header&text=Hi, I'm Bao&fontSize=56&fontColor=cad3f5&fontAlignY=38&desc=Full-stack%20%C2%B7%20Cloud%20%C2%B7%20DevOps%20%C2%B7%20AI%20Engineering&descAlignY=60&descSize=18" alt="Hi, I'm Bao" />
-
 <div align="center">
 
 <a href="https://nguyenbaohua.github.io">
@@ -14,7 +12,7 @@
 
 ### About me
 
-I've spent **12 years** building software.
+I've spent **8 years** building software.
 I like owning the whole journey of a product: the interface people click, the APIs behind it,
 the cloud it runs on, and, more and more, the LLMs that make it smarter.
 
